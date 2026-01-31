@@ -1,0 +1,11 @@
+#Ignore Large Datasets:
+
+#Ignore anything that's a matlab autosave file
+*.asv
+#Ignore any videos or sound files
+*.mp4
+*.wav
+#Ignore MSOffice files
+*.pptx
+*.docx
+*.xlsx

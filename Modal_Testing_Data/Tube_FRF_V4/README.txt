@@ -1,0 +1,2 @@
+Performed with 5800SL and Dycem Rubber pads between tube and chuck jaws. Chuck is lightly tightened.
+Measurements 1-6 Correspond with points 2-7, Measurement 7 Corresponds to Point 1 with a 15 degree offset towards point 2.
